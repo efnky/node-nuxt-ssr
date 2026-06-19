@@ -1,0 +1,13 @@
+{
+  "name": "node-nuxt-ssr",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "start": "node .output/server/index.mjs",
+    "dev": "nuxt dev"
+  },
+  "devDependencies": {
+    "nuxt": "3.12.4"
+  }
+}
